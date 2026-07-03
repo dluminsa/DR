@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.claude/
+debug_profiles/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+.env.*
